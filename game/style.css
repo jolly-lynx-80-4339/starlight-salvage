@@ -1,0 +1,40 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #05060f radial-gradient(ellipse at 50% 0%, #131a3a 0%, #05060f 70%);
+  color: #e8ecff; font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+}
+#wrap { width: 984px; max-width: 96vw; }
+#hud {
+  display: flex; justify-content: space-between; align-items: baseline;
+  padding: 10px 6px; font-size: 20px; letter-spacing: 1px;
+}
+#hud .label { font-size: 12px; color: #8fa0ff; letter-spacing: 3px; margin-right: 8px; }
+#lives { color: #ff5d7a; font-size: 22px; min-width: 120px; }
+#scoreBox { text-align: center; }
+#score { color: #ffe066; font-weight: 700; font-size: 26px; }
+#combo { color: #7df9c8; font-size: 14px; margin-left: 8px; min-width: 60px; display: inline-block; }
+#waveBox { text-align: right; min-width: 120px; }
+#wave { color: #7db4ff; font-weight: 700; font-size: 24px; }
+#stage { position: relative; border: 2px solid #2a3566; border-radius: 12px; overflow: hidden;
+  box-shadow: 0 0 40px rgba(80, 110, 255, .25); background: #070a1c; }
+canvas { display: block; width: 100%; height: auto; }
+#overlay {
+  position: absolute; inset: 0; display: flex; flex-direction: column; gap: 14px;
+  align-items: center; justify-content: center; text-align: center;
+  background: rgba(5, 6, 20, .72); padding: 24px; cursor: pointer;
+}
+#overlay.hidden { display: none; }
+#overlay h1 { font-size: 44px; letter-spacing: 4px; color: #ffe066;
+  text-shadow: 0 0 24px rgba(255, 224, 102, .55); }
+#overlay h2 { font-size: 22px; color: #7df9c8; letter-spacing: 2px; }
+#overlay p { color: #c6cfff; font-size: 16px; line-height: 1.7; max-width: 560px; }
+#overlay .big { font-size: 20px; color: #fff; }
+#overlay button {
+  background: #ffe066; color: #1a1400; border: none; border-radius: 999px;
+  padding: 12px 34px; font-size: 18px; font-weight: 700; letter-spacing: 2px; cursor: pointer;
+}
+#overlay button:hover { background: #fff0a0; }
+#help { display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: center;
+  padding: 12px 4px; color: #9aa7d8; font-size: 14px; }
+#help b { color: #e8ecff; }

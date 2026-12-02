@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Starlight Salvage — an original arcade game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <header id="hud">
+    <div id="lives" title="Lives">♥ ♥ ♥</div>
+    <div id="scoreBox"><span class="label">SCORE</span><span id="score">0</span><span id="combo"></span></div>
+    <div id="waveBox"><span class="label">WAVE</span><span id="wave">1</span></div>
+  </header>
+  <div id="stage">
+    <canvas id="game" width="960" height="600"></canvas>
+    <div id="overlay"></div>
+  </div>
+  <footer id="help">
+    <span><b>← ↑ ↓ → / WASD</b> fly</span>
+    <span><b>SPACE</b> fire bolt</span>
+    <span><b>P</b> pause</span>
+    <span><b>R</b> restart</span>
+    <span>Collect star shards · blast asteroids · don't get hit</span>
+  </footer>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
